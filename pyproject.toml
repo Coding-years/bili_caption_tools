@@ -1,0 +1,17 @@
+[project]
+name = "bili-caption-tools"
+version = "0.1.0"
+description = "B站视频字幕下载、语音转文字(ASR)与AI摘要工具"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bilibili-api-python>=17.4.1",
+    "faster-whisper>=1.2.1",
+    "httpx>=0.28.1",
+    "imageio-ffmpeg>=0.6.0",
+    "nvidia-cublas-cu12>=12.9.2.10",
+    "nvidia-cuda-nvrtc-cu12>=12.9.86",
+    "nvidia-cudnn-cu12>=9.22.0.52",
+    "openai>=2.33.0",
+    "python-dotenv>=1.2.2",
+]
